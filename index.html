@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplayer Frogger</title>
+    <style>
+        body { background: #222; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        canvas { background: #000; border: 4px solid #444; image-rendering: pixelated; }
+    </style>
+</head>
+<body>
+<canvas id="gameCanvas" width="800" height="600"></canvas>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="scripts/client/client.js"></script>
+</body>
+</html>
+
+<!--<!DOCTYPE html>-->
+<!--<html lang="en-US">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Frogger</title>-->
+<!--    <link rel="stylesheet" type="text/css" href="styles/styles.css">-->
+<!--</head>-->
+<!--<body>-->
+<!--    <div id="game">-->
+<!--        <div id="main-menu" class="screen">-->
+<!--            <button id="new-game-button">play game</button>-->
+<!--            <button id="high-scores-button">high scores</button>-->
+<!--            <button id="instructions-button">instructions</button>-->
+<!--            <button id="settings-button">settings</button>-->
+<!--            <button id="credits-button">credits</button>-->
+<!--        </div>-->
+<!--        <div id="game-play" class="screen">-->
+<!--            <canvas id="canvas" ></canvas>-->
+<!--        </div>-->
+<!--        <div id="settings" class="screen">-->
+<!--            <button id="settings-back-button" class="back-button">back</button>-->
+<!--            <h1>settings</h1>-->
+<!--        </div>-->
+<!--        <div id="high-scores" class="screen">-->
+<!--            <button id="high-scores-back-button" class="back-button">back</button>-->
+<!--            <h1>high scores</h1>-->
+<!--        </div>-->
+<!--        <div id="instructions" class="screen">-->
+<!--            <button id="instructions-back-button" class="back-button">back</button>-->
+<!--            <h1>instructions</h1>-->
+<!--        </div>-->
+<!--        <div id="credits" class="screen">-->
+<!--            <button id="credits-back-button" class="back-button">back</button>-->
+<!--            <h1>credits</h1>-->
+<!--            <h3>Graphic Designer</h3>-->
+<!--            <p>Brynne McMurray</p>-->
+<!--            <h3>Full-Stack Developer</h3>-->
+<!--            <p>Matthew Larsen</p>-->
+<!--        </div>-->
+<!--    </div>-->
+<!--    <script data-main="scripts/client/Loader" src="scripts/client/Require.js"></script>-->
+<!--</body>-->
+<!--</html>-->
